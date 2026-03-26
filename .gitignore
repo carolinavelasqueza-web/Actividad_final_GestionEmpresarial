@@ -1,0 +1,22 @@
+# Archivos compilados
+bin/
+*.class
+
+# Librerías externas (drivers JDBC)
+lib/*.jar
+lib/mysql-connector-j-*.jar
+
+# Configuración de IDE
+.vscode/
+.idea/
+*.iml
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Contraseñas y configuraciones sensibles
+*.properties
+!src/database/ConexionBD.java
